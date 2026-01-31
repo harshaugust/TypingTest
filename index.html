@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spelling Check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="panel panel-wrong" aria-label="Wrong spellings">
+    <h2 class="panel-title">Wrong</h2>
+    <ul class="panel-list" id="wrongList"></ul>
+  </aside>
+
+  <main class="app">
+    <header>
+      <h1>Spelling Check</h1>
+      <p class="tagline">Hear the word, type the spelling.</p>
+    </header>
+
+    <section class="score-board">
+      <span class="score-label">Score</span>
+      <span class="score-value" id="score">0</span>
+      <span class="timer" id="timer" aria-live="off">0:00</span>
+    </section>
+
+    <section class="controls">
+      <button type="button" class="btn btn-play" id="playBtn" aria-label="Play word">
+        Play word
+      </button>
+    </section>
+
+    <section class="input-section">
+      <label for="answer">Your spelling</label>
+      <input
+        type="text"
+        id="answer"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        placeholder="Type the word you heard…"
+        aria-describedby="result-message"
+      />
+    </section>
+
+    <section class="actions">
+      <button type="button" class="btn btn-check" id="checkBtn">Check spelling</button>
+      <button type="button" class="btn btn-next" id="nextBtn">Next word</button>
+    </section>
+
+    <section class="result" id="result" aria-live="polite" aria-atomic="true" hidden>
+      <p id="result-message"></p>
+    </section>
+  </main>
+
+  <aside class="panel panel-correct" aria-label="Correct spellings">
+    <h2 class="panel-title">Correct</h2>
+    <ul class="panel-list" id="correctList"></ul>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
