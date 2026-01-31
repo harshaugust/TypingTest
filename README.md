@@ -32,6 +32,16 @@ Or double-click `index.html` to open it in your default browser.
 
 ## Tech
 
-- Plain HTML, CSS, and JavaScript.
+- Plain HTML, CSS, and JavaScript (ES modules).
 - No build step or frameworks.
-- Word list and logic in `app.js`; styling in `styles.css`.
+- **Modular structure** for scalability:
+  - `js/config.js` — App settings (delays, speech rate).
+  - `js/state.js` — Session state (score, current word).
+  - `js/data/words.js` — Word list (add categories/levels here).
+  - `js/words.js` — Word selection logic.
+  - `js/speech.js` — Text-to-speech.
+  - `js/timer.js` — Focus-based timer.
+  - `js/panels.js` — Wrong/Correct panel updates.
+  - `js/ui.js` — Result, score, focus helpers.
+  - `js/app.js` — Wires everything and handles events.
+- Styling in `styles.css`.
